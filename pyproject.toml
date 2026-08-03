@@ -1,0 +1,15 @@
+[project]
+name = "proplogic-sat"
+version = "0.1.0"
+description = "Propositional logic toolkit: parser, truth tables, CNF conversion, resolution prover, and a Tkinter GUI"
+requires-python = ">=3.9"
+
+[project.scripts]
+proplogic-gui = "proplogic.gui:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
